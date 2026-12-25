@@ -4,3 +4,5 @@ __pycache__/
 *.pdf
 *.zip
 .ipynb_checkpoints/
+.csv
+.txt
